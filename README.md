@@ -1,18 +1,17 @@
-# PlayGround
+# Hearth & Hollow — A Living Frontier
 
-<!-- omgithub:readme:start -->
-## 🚀 Build, play, and remix with OMGithub
+A small, playable isometric frontier-life game about making a home across two river villages. Explore Bramblewick and Ashford, meet the townsfolk, earn gold through local jobs, gather resources, run a shop, craft a sword, and take a boat onto the river.
 
-**Created using [OMGithub.com](https://go.ondev.store/).**
+## Play
 
-[![OMGithub](https://img.shields.io/badge/OMGithub-Open%20project-orange?style=for-the-badge)](https://go.ondev.store/everyonedonut3com-cloud/PlayGround)
-[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&style=for-the-badge)](https://github.com/everyonedonut3com-cloud/PlayGround)
+Open `index.html` in a modern desktop or mobile browser. No build step or external game engine is required.
 
-- 🎮 [Open the project](https://go.ondev.store/everyonedonut3com-cloud/PlayGround).
-- ✨ [Remix this project](https://go.ondev.store/everyonedonut3com-cloud/PlayGround?remix=1).
-- 💻 [Explore the source](https://github.com/everyonedonut3com-cloud/PlayGround).
-- 🛠️ [Check build runs](https://github.com/everyonedonut3com-cloud/PlayGround/actions).
-- 🐛 [Report an issue](https://github.com/everyonedonut3com-cloud/PlayGround/issues).
-- 👤 [Explore the creator's projects](https://go.ondev.store/everyonedonut3com-cloud).
-- 🌍 [Create with OMGithub](https://go.ondev.store/).
-<!-- omgithub:readme:end -->
+- **WASD / arrow keys:** walk
+- **Shift:** run (uses stamina)
+- **E / Space:** interact with nearby people, shops, resources, animals, or monsters
+- **I:** open your satchel
+- **1–6:** select a hotbar slot
+- **Touch:** on-screen movement and ACT controls appear on smaller screens
+- **Esc:** close a conversation or menu
+
+Start with 32 gold. Work with the market keeper, blacksmith, farm, or guard to earn more. Collect oakwood and iron ore in the wilds, sell goods, shop for tools, and grow your frontier renown. The river villages are peaceful; dangerous creatures live beyond their roads.
